@@ -1,0 +1,107 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $K$ be a field with $\\operatorname{char}K\\ne 2$ and $|K|\\ge 4$",
+      "id": "field-range",
+      "lean_fragment": "(2 : K) ≠ 0 → (4 : Cardinal) ≤ Cardinal.mk K",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The source multiplication is any commutative bilinear product",
+      "id": "source-product",
+      "lean_fragment": "∀ (μ : V →ₗ[K] V →ₗ[K] V), (∀ x y, μ x y = μ y x)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with $\\dim_K E=5$",
+      "id": "dimension",
+      "lean_fragment": "Module.finrank K (Fin 5 → K) = 5",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Here $E$ has a natural basis $(e_i)$ with $e_ie_j=0$ for $i\\ne j$",
+      "id": "natural-basis",
+      "lean_fragment": "ν (Pi.basisFun K (Fin 5) i) (Pi.basisFun K (Fin 5) j) = 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "an injective multiplicative $K$-linear map",
+      "id": "embedding",
+      "lean_fragment": "(∀ x y, f (μ x y) = ν (f x) (f y))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with $E^2\\subseteq\\Phi(A)$",
+      "id": "square",
+      "lean_fragment": "CFVQuestion37.productSpan ν ≤ LinearMap.range f",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d704b61c83b859884e92e4a07978792a0a35a516",
+  "reading": {
+    "en": {
+      "contribution": "The registered proposition asks for a five-dimensional evolution envelope for every three-dimensional commutative bilinear algebra when two is nonzero and the field has at least four elements. The embedding is injective even for degenerate products and its image contains the linear span of all ambient products.",
+      "credit": "Costoya, Fernández Ouaridi and Viruel posed Question 3.7. Kaygorodov, Martín González and Viruel restate the attainment question in Question 42. Dylan Z. Liu gives the full written result in Theorem 1.2 and this case in section 5.2. The fixed TrureTuring theorem supplies the formal construction.",
+      "motivation": "Question 3.7 asks when the triangular dimension bound for embedding commutative algebras in evolution algebras is attained. Dimension three is the first nontrivial field-dependent case and the unrestricted bound there is six.",
+      "statement": "Let $K$ be a field with $\\operatorname{char}K\\ne 2$ and $|K|\\ge 4$, and let $A$ be a three-dimensional commutative $K$-algebra. Show that every such $A$ has an evolution envelope $(E,\\Phi)$ with $\\dim_K E=5$. Here $E$ has a natural basis $(e_i)$ with $e_ie_j=0$ for $i\\ne j$, and $\\Phi\\colon A\\hookrightarrow E$ is an injective multiplicative $K$-linear map with $E^2\\subseteq\\Phi(A)$, where $E^2$ is the linear span of all products in $E$.\n\nConsequently $\\operatorname{edim}(A)\\le 5$, so the triangular upper bound $3(3+1)/2=6$ is never attained in this field range.",
+      "title": "Five-dimensional evolution envelopes in dimension three over fields of characteristic different from two with at least four elements (Costoya–Fernández Ouaridi–Viruel, Question 3.7)"
+    },
+    "zh": {
+      "contribution": "登记命题要求在非特征二且至少有四个元素的域上，为每个三维交换双线性代数给出五维演化包络。即使源乘法退化，嵌入也须单射，且其像须包含目标中所有乘积的线性张成。",
+      "credit": "Costoya、Fernández Ouaridi 与 Viruel 提出问题 3.7，Kaygorodov、Martín González 与 Viruel 在问题 42 第一问重述上界可达性。Dylan Z. Liu 的定理 1.2 和第 5.2 节给出书面解答，固定版本的 TrureTuring 定理给出形式化构造。",
+      "motivation": "原论文问题 3.7 询问交换代数嵌入演化代数时何时能达到三角上界。三维时一般上界为六，可达性随底域而变。",
+      "statement": "设 $K$ 为满足 $\\operatorname{char}K\\ne 2$ 且 $|K|\\ge 4$ 的域，$A$ 为三维交换 $K$-代数。证明每个这样的 $A$ 都有演化包络 $(E,\\Phi)$，其中 $\\dim_K E=5$。这里 $E$ 具有自然基 $(e_i)$，满足 $i\\ne j$ 时 $e_ie_j=0$，而 $\\Phi\\colon A\\hookrightarrow E$ 是保持乘法的单射 $K$-线性映射，且 $E^2\\subseteq\\Phi(A)$，其中 $E^2$ 为 $E$ 中所有乘积的线性张成。\n\n因此 $\\operatorname{edim}(A)\\le 5$，在上述域的范围内，三角上界 $3(3+1)/2=6$ 不可达到。",
+      "title": "非特征二且至少有四个元素的域上三维代数的五维演化包络（Costoya、Fernández Ouaridi 与 Viruel，问题 3.7）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-023752-C9B3-CFVQuestion37TernaryEvolutionEnvelopeOddField",
+  "review_scope": {
+    "boundary_cases": "Odd-characteristic-or-zero fields of cardinality at least four are precisely the fields of characteristic different from two apart from F3. F27 over F3 has minimum six by Liu Theorem 1.3(b) and the reported Winograd–de Groote bound. Characteristic two also admits examples attaining six by Liu Theorem 1.3(c,d).",
+    "correspondence": {
+      "conclusion": "The target produces a commutative bilinear multiplication on the five-coordinate space with a natural basis and a multiplicative injective linear map whose range contains the full product span.",
+      "correspondence": "In dimension three the triangular bound is six. Nonattainment means the integer minimum is at most five. Proposition 3.2 gives an envelope at that minimum and zero-product direct summands extend it to dimension five. The frozen Lean coordinate formulation gives exactly that envelope.",
+      "definitions": "CFV Definition 3.1 requires an evolution algebra, an algebra monomorphism and square containment. Proposition 3.2 proves that computing the minimum over such envelopes gives the same value as computing it over general evolution embeddings.",
+      "hypotheses": "The frozen formulation fixes dimension three and quantifies over all fields of characteristic different from two and cardinality at least four, all three-dimensional vector spaces over each field and all commutative bilinear products on them.",
+      "reviewer": "site-review-csCxH4buNIeE5RmMa7PXlZJgTO4Q-lGhryXub4vy0gM",
+      "scope": "This is the universal nonattainment result over the specified fields in dimension three. The KMV uniqueness and infinite-dimensional questions concern separate statements. Liu Theorem 1.2 gives the broader all-field and all-positive-dimension answer.",
+      "source_statement": "CFV arXiv:2609.32784v1, page 7, Question 3.7 asks whether the minimum evolution embedding dimension can equal n(n+1)/2 over a fixed field. KMV arXiv:2610.22248v1, page 26, Question 42 first sentence restates the attainment question."
+    },
+    "dependencies": "The frozen statement imports two Mathlib modules. The verified adapter uses five_dimensional_envelope at ae730907a652f2aa2eabd563a82c9a38e038b9d3, obtaining the target commutativity from its evolution predicate and the same span by definitional equality.",
+    "domains": "K is a field, V is a K-vector space of finrank three, and both multiplications are curried bilinear maps. Standard finite coordinate spaces model the target. Finite and infinite fields are permitted.",
+    "nonvacuity": "K may be Q, F5 or F9 and every commutative bilinear product on K cubed qualifies. The zero product verifies the scope includes degenerate examples. CFV Theorem 5.6 makes K[t]/(t^3) a sharp example in each admitted field.",
+    "preparer": "site-publication-d704b61c83b859884e92e4a07978792a0a35a516",
+    "reviewer": "site-review-csCxH4buNIeE5RmMa7PXlZJgTO4Q-lGhryXub4vy0gM",
+    "source_sha256": "9ed1c996719233a579441636089b0b1711f88cf25b4494f2372406f4fd343fac",
+    "target_digest": "178522a56958f194376236583d7f7b70bd756000bb98711fc52d8c6d77bb6a17"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Cristina Costoya",
+      "Amir Fernández Ouaridi",
+      "Antonio Viruel"
+    ],
+    "locator": "arXiv:2609.32784v1, §3, Question 3.7, p. 7, restricted to n = 3, characteristic different from two and at least four field elements. The same restricted attainment question occurs in arXiv:2610.22248v1, §2.2.6, Question 42, first sentence, p. 26.",
+    "path": "README.md",
+    "prior_credit": "Costoya, Fernández Ouaridi and Viruel give the triangular upper bound in Theorems 2.1 and 3.5. Liu gives a later written answer for all fields and dimensions in Theorem 1.2. Section 5.2 proves nonattainment of six for exactly the field range of this entry in dimension three. With Proposition 3.2 of the original paper, the resulting envelope of dimension at most five extends to dimension five by adjoining coordinates with zero multiplication. Liu's Theorem 1.3(b) identifies the excluded case F_27 over F_3 as an example attaining six. TrureTuring formalizes the universal five-dimensional construction in TernaryOddFieldEnvelope.five_dimensional_envelope at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+    "revision": "d704b61c83b859884e92e4a07978792a0a35a516",
+    "sha256": "9ed1c996719233a579441636089b0b1711f88cf25b4494f2372406f4fd343fac"
+  },
+  "source_digest": "9ed1c996719233a579441636089b0b1711f88cf25b4494f2372406f4fd343fac",
+  "sources": {
+    "README.md": {
+      "sha256": "9ed1c996719233a579441636089b0b1711f88cf25b4494f2372406f4fd343fac"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.LinearAlgebra.Dimension.Finrank\nimport Mathlib.LinearAlgebra.StdBasis\n\n/-- The square of an algebra is the linear span of all its products. -/\ndef CFVQuestion37.productSpan {K W : Type} [Field K] [AddCommGroup W] [Module K W]\n    (ν : W →ₗ[K] W →ₗ[K] W) : Submodule K W :=\n  Submodule.span K {z | ∃ x y, ν x y = z}\n\n/-- The dimension-three case of the evolution envelope bound over fields of\ncharacteristic different from two with at least four elements. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (K V : Type) [Field K] [AddCommGroup V] [Module K V],\n    (2 : K) ≠ 0 → (4 : Cardinal) ≤ Cardinal.mk K → Module.finrank K V = 3 →\n    ∀ (μ : V →ₗ[K] V →ₗ[K] V), (∀ x y, μ x y = μ y x) →\n      ∃ (ν : (Fin 5 → K) →ₗ[K] (Fin 5 → K) →ₗ[K] (Fin 5 → K))\n        (f : V →ₗ[K] (Fin 5 → K)),\n        Module.finrank K (Fin 5 → K) = 5 ∧\n        (∀ x y, ν x y = ν y x) ∧\n        (∀ i j : Fin 5, i ≠ j →\n          ν (Pi.basisFun K (Fin 5) i) (Pi.basisFun K (Fin 5) j) = 0) ∧\n        Function.Injective f ∧\n        (∀ x y, f (μ x y) = ν (f x) (f y)) ∧\n        CFVQuestion37.productSpan ν ≤ LinearMap.range f\n",
+    "state": "preparing",
+    "target_digest": "178522a56958f194376236583d7f7b70bd756000bb98711fc52d8c6d77bb6a17"
+  },
+  "target_id": "proposition"
+}
