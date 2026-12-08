@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-023752-C9B3-CFVQuestion37TernaryEvolutionEnvelopeOddField",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $K$ be a field with $\\operatorname{char}K\\ne 2$ and $|K|\\ge 4$, and let $A$ be a three-dimensional commutative $K$-algebra. Show that every such $A$ has an evolution envelope $(E,\\Phi)$ with $\\dim_K E=5$. Here $E$ has a natural basis $(e_i)$ with $e_ie_j=0$ for $i\\ne j$, and $\\Phi\\colon A\\hookrightarrow E$ is an injective multiplicative $K$-linear map with $E^2\\subseteq\\Phi(A)$, where $E^2$ is the linear span of all products in $E$.\n\nConsequently $\\operatorname{edim}(A)\\le 5$, so the triangular upper bound $3(3+1)/2=6$ is never attained in this field range.",
+          "title": "Five-dimensional evolution envelopes in dimension three over fields of characteristic different from two with at least four elements (Costoya–Fernández Ouaridi–Viruel, Question 3.7)",
+          "value": "The five-dimensional bound saves a dimension in the general construction for every ternary commutative product in the stated field range. The construction must embed the original vector space injectively even when its product is degenerate."
+        },
+        "zh": {
+          "statement": "设 $K$ 为满足 $\\operatorname{char}K\\ne 2$ 且 $|K|\\ge 4$ 的域，$A$ 为三维交换 $K$-代数。证明每个这样的 $A$ 都有演化包络 $(E,\\Phi)$，其中 $\\dim_K E=5$。这里 $E$ 具有自然基 $(e_i)$，满足 $i\\ne j$ 时 $e_ie_j=0$，而 $\\Phi\\colon A\\hookrightarrow E$ 是保持乘法的单射 $K$-线性映射，且 $E^2\\subseteq\\Phi(A)$，其中 $E^2$ 为 $E$ 中所有乘积的线性张成。\n\n因此 $\\operatorname{edim}(A)\\le 5$，在上述域的范围内，三角上界 $3(3+1)/2=6$ 不可达到。",
+          "title": "非特征二且至少有四个元素的域上三维代数的五维演化包络（Costoya、Fernández Ouaridi 与 Viruel，问题 3.7）",
+          "value": "在所列域的范围内，五维上界对每个三维交换乘积都比一般构造少用一维。即使乘法退化，构造仍须单射嵌入整个源向量空间。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Cristina Costoya",
+          "Amir Fernández Ouaridi",
+          "Antonio Viruel"
+        ],
+        "locator": "arXiv:2609.32784v1, §3, Question 3.7, p. 7, restricted to n = 3, characteristic different from two and at least four field elements. The same restricted attainment question occurs in arXiv:2610.22248v1, §2.2.6, Question 42, first sentence, p. 26.",
+        "path": "README.md",
+        "prior_credit": "Costoya, Fernández Ouaridi and Viruel give the triangular upper bound in Theorems 2.1 and 3.5. Liu gives a later written answer for all fields and dimensions in Theorem 1.2. Section 5.2 proves nonattainment of six for exactly the field range of this entry in dimension three. With Proposition 3.2 of the original paper, the resulting envelope of dimension at most five extends to dimension five by adjoining coordinates with zero multiplication. Liu's Theorem 1.3(b) identifies the excluded case F_27 over F_3 as an example attaining six. TrureTuring formalizes the universal five-dimensional construction in TernaryOddFieldEnvelope.five_dimensional_envelope at ae730907a652f2aa2eabd563a82c9a38e038b9d3.",
+        "revision": "d704b61c83b859884e92e4a07978792a0a35a516",
+        "sha256": "9ed1c996719233a579441636089b0b1711f88cf25b4494f2372406f4fd343fac"
+      },
+      "state": "preparing",
+      "target_digest": "178522a56958f194376236583d7f7b70bd756000bb98711fc52d8c6d77bb6a17"
+    }
+  }
 }
