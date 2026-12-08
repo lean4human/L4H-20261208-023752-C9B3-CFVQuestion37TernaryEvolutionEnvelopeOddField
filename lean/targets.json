@@ -24,6 +24,30 @@
           "value": "在所列域的范围内，五维上界对每个三维交换乘积都比一般构造少用一维。即使乘法退化，构造仍须单射嵌入整个源向量空间。"
         }
       },
+      "review": {
+        "boundary_cases": "Odd-characteristic-or-zero fields of cardinality at least four are precisely the fields of characteristic different from two apart from F3. F27 over F3 has minimum six by Liu Theorem 1.3(b) and the reported Winograd–de Groote bound. Characteristic two also admits examples attaining six by Liu Theorem 1.3(c,d).",
+        "correspondence": {
+          "conclusion": "The target produces a commutative bilinear multiplication on the five-coordinate space with a natural basis and a multiplicative injective linear map whose range contains the full product span.",
+          "correspondence": "In dimension three the triangular bound is six. Nonattainment means the integer minimum is at most five. Proposition 3.2 gives an envelope at that minimum and zero-product direct summands extend it to dimension five. The frozen Lean coordinate formulation gives exactly that envelope.",
+          "definitions": "CFV Definition 3.1 requires an evolution algebra, an algebra monomorphism and square containment. Proposition 3.2 proves that computing the minimum over such envelopes gives the same value as computing it over general evolution embeddings.",
+          "hypotheses": "The frozen formulation fixes dimension three and quantifies over all fields of characteristic different from two and cardinality at least four, all three-dimensional vector spaces over each field and all commutative bilinear products on them.",
+          "reviewer": "site-review-csCxH4buNIeE5RmMa7PXlZJgTO4Q-lGhryXub4vy0gM",
+          "scope": "This is the universal nonattainment result over the specified fields in dimension three. The KMV uniqueness and infinite-dimensional questions concern separate statements. Liu Theorem 1.2 gives the broader all-field and all-positive-dimension answer.",
+          "source_statement": "CFV arXiv:2609.32784v1, page 7, Question 3.7 asks whether the minimum evolution embedding dimension can equal n(n+1)/2 over a fixed field. KMV arXiv:2610.22248v1, page 26, Question 42 first sentence restates the attainment question."
+        },
+        "dependencies": "The frozen statement imports two Mathlib modules. The verified adapter uses five_dimensional_envelope at ae730907a652f2aa2eabd563a82c9a38e038b9d3, obtaining the target commutativity from its evolution predicate and the same span by definitional equality.",
+        "domains": "K is a field, V is a K-vector space of finrank three, and both multiplications are curried bilinear maps. Standard finite coordinate spaces model the target. Finite and infinite fields are permitted.",
+        "evidence": {
+          "audit_sha256": "72221d43fb8a664d8587741b100b56523c69e44519c08685d919249ef3c6a1d2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "60c73fad31012b277f1bccd4720dc4ea9c43fc6b3f3cfd0394369313286e5e70"
+        },
+        "nonvacuity": "K may be Q, F5 or F9 and every commutative bilinear product on K cubed qualifies. The zero product verifies the scope includes degenerate examples. CFV Theorem 5.6 makes K[t]/(t^3) a sharp example in each admitted field.",
+        "preparer": "site-publication-d704b61c83b859884e92e4a07978792a0a35a516",
+        "reviewer": "site-review-csCxH4buNIeE5RmMa7PXlZJgTO4Q-lGhryXub4vy0gM",
+        "source_sha256": "9ed1c996719233a579441636089b0b1711f88cf25b4494f2372406f4fd343fac",
+        "target_digest": "178522a56958f194376236583d7f7b70bd756000bb98711fc52d8c6d77bb6a17"
+      },
       "source": {
         "authors": [
           "Cristina Costoya",
@@ -36,7 +60,7 @@
         "revision": "d704b61c83b859884e92e4a07978792a0a35a516",
         "sha256": "9ed1c996719233a579441636089b0b1711f88cf25b4494f2372406f4fd343fac"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "178522a56958f194376236583d7f7b70bd756000bb98711fc52d8c6d77bb6a17"
     }
   }
