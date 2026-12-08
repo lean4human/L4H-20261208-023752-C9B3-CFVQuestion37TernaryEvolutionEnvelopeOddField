@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "F3 is excluded by cardinality and every characteristic-two field is excluded by the first hypothesis. Characteristic-three extensions such as F9 are included.",
+      "clause": "field-range",
+      "conclusion": "The common field remains K throughout the source, target and embedding.",
+      "definitions": "The Field typeclass fixes the field operations. The numeral two is interpreted in K and Cardinal.mk K measures the entire carrier.",
+      "dependencies": "The field and cardinality conditions are hypotheses in the independently compiled frozen proposition.",
+      "hypotheses": "The two exact assumptions are 2 nonzero in K and cardinality at least four. No characteristic-zero or infinitude assumption is present.",
+      "nonvacuity": "Q, F5 and F9 witness that the field assumptions cover characteristic zero and finite odd characteristics.",
+      "quantifiers": "The proposition quantifies over every field K and requires both displayed field hypotheses before any product is selected.",
+      "scope_and_credit": "This is the restricted dimension-three field range of CFV Question 3.7 and KMV Question 42, and is exactly the odd-characteristic-or-zero case of Liu section 5.2 apart from F3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degenerate products, including the zero product, are admitted, as are nonassociative and nonunital products.",
+      "clause": "source-product",
+      "conclusion": "The conclusion uniformly gives an envelope for each such product.",
+      "definitions": "A curried K-linear map into the module of K-linear maps is bilinear. The preceding finrank hypothesis specifies dimension three.",
+      "dependencies": "The upstream proof transports the product through the coordinate isomorphism from a basis of V and retains its commutativity.",
+      "hypotheses": "The source is a field module of dimension three and the supplied product is commutative.",
+      "nonvacuity": "For example the zero product on K cubed qualifies and still requires the embedding of all three dimensions.",
+      "quantifiers": "Every K-vector space of finrank three and every commutative product on it are universally quantified.",
+      "scope_and_credit": "This specializes the dimension parameter of CFV Question 3.7 to three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If a smaller envelope exists, adjoining zero-product coordinates preserves its natural basis, embedding and square containment.",
+      "clause": "dimension",
+      "conclusion": "The ambient space has dimension exactly five, which proves the requested upper bound.",
+      "definitions": "Functions from Fin 5 to K form the coordinate space with its standard basis.",
+      "dependencies": "CFV Proposition 3.2 identifies the two minima, and padding by a zero-product space proves equivalence to the upper-bound formulation.",
+      "hypotheses": "Only the universal field and source assumptions are used to require the envelope.",
+      "nonvacuity": "Dimension five describes the ambient vector space and fits a three-dimensional injective image.",
+      "quantifiers": "For each source product the existential witnesses comprise a product and linear map into the same five-coordinate space.",
+      "scope_and_credit": "Liu Theorem 1.2 and section 5.2 already give the upper bound in writing. CFV Theorem 5.6 gives an example with minimum five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Basis squares can be zero or nonzero, as allowed by the paper.",
+      "clause": "natural-basis",
+      "conclusion": "These conditions make the witnessed algebra an evolution algebra.",
+      "definitions": "The standard basis is Pi.basisFun. The witnessed bilinear product is explicitly commutative and the cross-products of this basis vanish.",
+      "dependencies": "The upstream theorem supplies the same coordinate naturality and its evolution predicate supplies the commutativity projection.",
+      "hypotheses": "The index hypothesis is i distinct from j.",
+      "nonvacuity": "The coordinate basis has five distinct members and the condition constrains genuine pairs of basis vectors.",
+      "quantifiers": "Distinct coordinate indices are universally quantified for the witnessed product.",
+      "scope_and_credit": "This implements the evolution algebra in CFV Definition 3.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Injectivity still applies to vectors annihilated by the entire source algebra.",
+      "clause": "embedding",
+      "conclusion": "The linear map is an algebra monomorphism preserving every product.",
+      "definitions": "Lean declares f as a K-linear map and separately requires Function.Injective f.",
+      "dependencies": "The fixed upstream proof uses separating coordinate forms and verifies the identity by bilinearity.",
+      "hypotheses": "The field, rank and source commutativity assumptions are in the antecedent.",
+      "nonvacuity": "The zero product still requires distinct source vectors to have distinct images.",
+      "quantifiers": "The linear map is existentially selected along with the target product, with product preservation for every pair of source vectors.",
+      "scope_and_credit": "This is the monomorphism part of CFV Definition 3.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The clause includes products involving ambient vectors outside the image, even when the source product is degenerate.",
+      "clause": "square",
+      "conclusion": "The image contains the full square and is therefore an ideal.",
+      "definitions": "productSpan is the linear span of values ν x y and range f is the linear image of the source.",
+      "dependencies": "The upstream Annihilator.square unfolds to the same Submodule.span, and the compiled adapter checks the definitional identification.",
+      "hypotheses": "The products range over all ambient vectors.",
+      "nonvacuity": "For a zero target product containment is automatic while the other witness requirements still hold.",
+      "quantifiers": "Containment covers every element of the linear span of all target products.",
+      "scope_and_credit": "This is the square containment in CFV Definition 3.1 and connects to the ideal wording of KMV Question 42.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "60c73fad31012b277f1bccd4720dc4ea9c43fc6b3f3cfd0394369313286e5e70",
+  "repository": "lean4human/L4H-20261208-023752-C9B3-CFVQuestion37TernaryEvolutionEnvelopeOddField",
+  "reviewer_operation": "site-review-csCxH4buNIeE5RmMa7PXlZJgTO4Q-lGhryXub4vy0gM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen bilingual problem and Lean file were checked against both versioned PDFs, CFV Definition 3.1 and Proposition 3.2 on page 5, Theorem 3.5 on page 6 and Question 3.7 on page 7, together with the first sentence and source attribution of KMV Question 42 on page 26. The cited clauses cover the base field, dimension and arbitrary source product, ambient dimension, natural basis, injective multiplicative linear map and full square containment. Integer nonattainment and an exact five-dimensional envelope are equivalent by Proposition 3.2 and adjoining zero-product coordinates. Liu Theorem 1.2 and section 5.2 already prove this entire restricted result. Theorem 1.3 and the cited bilinear complexity bound support the excluded cases. CFV Theorem 5.6 supplies sharpness for a particular algebra. The fixed upstream adapter was independently compiled for the literal frozen target.",
+  "source_digest": "9ed1c996719233a579441636089b0b1711f88cf25b4494f2372406f4fd343fac",
+  "target_id": "proposition"
+}
